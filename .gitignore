@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-.venv/
-.ipynb_checkpoints/
-# downloaded data (re-created by the script; do not commit)
-data/
-creditcard.csv
